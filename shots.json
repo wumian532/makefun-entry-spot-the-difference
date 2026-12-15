@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-hunt.jpg", "query": "?shot=cover" },
+  { "name": "2-hint-loupe.jpg", "query": "?shot=hint" },
+  { "name": "3-abyssal-ten.jpg", "query": "?shot=master" },
+  { "name": "4-dossier-sets.jpg", "query": "?shot=cases" }
+]

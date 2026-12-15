@@ -1,0 +1,10 @@
+node_modules/
+out/
+.env
+.env.*
+*.enc.json
+*.key
+*.pem
+*.tar.gz
+vault/
+.DS_Store
